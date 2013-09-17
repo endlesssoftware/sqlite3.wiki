@@ -7,6 +7,17 @@ The first step is to create an orphaned branch to commit the latest SQLite sourc
     git checkout master
     git checkout --orphan issue-19
 
+    git rm -rf .
+
+    git add .gitignore
+
+    wget http://....sqlite3-preprocessed...zip
+    unzip -jaa sqlite3-pre...zip
+    rm sqlite3-pre...zip
+
+    git add .
+    git commit -m "Load official SQLite 3.8.0.2"
+
 ...pointer to blog about setting up NFS...
 ...show the commands used to create a blank branch, fetch unpack and commit the current sqlite3 release...
 
