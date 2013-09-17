@@ -1,0 +1,1 @@
+Explain how and why VMS version numbers for SQLite work.
