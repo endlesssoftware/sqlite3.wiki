@@ -1,0 +1,1 @@
+Welcome to the sqlite3 wiki!
