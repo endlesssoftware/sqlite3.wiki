@@ -36,4 +36,9 @@ Once the code is in the repository, merge in the master branch which consists of
 
     git merge master
 
-This is likely to produce a number of conflicts that will require human intervention to correct.  These are usually quite simple to resolve, just slightly time consuming.  A better way to do this is likely to take the SQLite fossil repository, convert it to a git repository and then merge.  However, the fossil repository includes the source code in its unpre-processed form.  Maybe a project for the future...
+This is likely to produce a number of conflicts that will require human intervention to correct.  These are usually quite simple to resolve, just slightly time consuming.
+
+After the merge has been completed and committed, switch to the OpenVMS system and test the build to see that it at least completes without error.
+
+    $ MMK CLEAN
+    $ MMK
