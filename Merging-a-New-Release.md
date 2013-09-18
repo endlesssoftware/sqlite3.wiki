@@ -29,6 +29,7 @@ Which would be followed by the remaining commands to commit the code to the repo
 
     unzip -jaa sqlite-preprocessed-3071600.zip
     rm sqlite-preprocessed-3071600.zip
+    rename 'y/A-Z/a-z/' *
     git add .
     git commit -m "Load official SQLite 3.7.16.0"
 
