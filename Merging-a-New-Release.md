@@ -62,4 +62,5 @@ With the new release now available at Github, go to the (project page)[https://g
 
 Obviously, changing for the version being built.  For full details on SQLite version numbering, read [[SQLite for OpenVMS Version Numbers]].
 
-Lastly, it is important not to skip too far ahead between releases as it may become very difficult to consolidate changes and determine what it correct.  It is far better merge the releases incrementally, which will also allow the OpenVMS version to remain in sync with the latest official SQLite.
+Lastly, it is important not to skip too far ahead between releases as it may become very difficult to consolidate changes and determine what it correct.  It is far better merge the releases incrementally, which will also allow the OpenVMS version to remain in sync with the latest official SQLite.  Join the 
+(sqlite-announce)[http://sqlite.org/support.html] mailing list.
