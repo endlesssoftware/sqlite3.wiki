@@ -60,4 +60,4 @@ With the new release now available at Github, go to the (project page)[https://g
     Release title: SQLite3 V7.16 for OpenVMS
     Description: SQLite3 V7.16 for OpenVMS (based on sqlite 3.7.16.0)
 
-Obviously, changing for the version being built.  For full details on SQLite version numbering, read [[SQLITE
+Obviously, changing for the version being built.  For full details on SQLite version numbering, read [[SQLite for OpenVMS Version Numbers]].
