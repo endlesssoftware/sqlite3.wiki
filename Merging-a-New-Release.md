@@ -57,8 +57,8 @@ Once merged, remove the old branch and push the changes back to Github.
 With the new release now available at Github, go to the (project page)[https://github.com/endlesssoftware/sqlite3] and click the 'release' link.  This will take you to the Releases page.  From there, click "Draft a new release" and fill out the fields, like so:
 
     Tag version: V7.16
-    Release title: SQLite3 V7.16 for OpenVMS
-    Description: SQLite3 V7.16 for OpenVMS (based on sqlite 3.7.16.0)
+    Release title: SQLite3 for OpenVMS V7.16
+    Description: SQLite3 for OpenVMS V7.16 (based on sqlite 3.7.16.0)
 
 Obviously, changing for the version being built.  For full details on SQLite version numbering, read [[SQLite for OpenVMS Version Numbers]].
 
