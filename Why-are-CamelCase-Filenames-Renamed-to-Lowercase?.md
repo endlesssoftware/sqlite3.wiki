@@ -22,6 +22,6 @@ The reason is, because the version of NFS in use at Endless Software Solutions h
 
     SQLITE$I$NT.H;1                            290/290       23-SEP-2013 10:35:24.263
 
-Now, it might be said that the build descriptions could be changed to support the ''$''-signs that appear in the filenames.  However, if the source is downloaded in a compressed archive and unpacked on an OpenVMS system, the UNZIP or VMSTAR utility will use a much more sane translation method.
+Now, it might be said that the build descriptions could be changed to support the $-signs that appear in the filenames.  However, if the source is downloaded in a compressed archive and unpacked on an OpenVMS system, the UNZIP or VMSTAR utility will use a much more sane translation method.
 
 There are plans for an OpenVMS git client based around a port of libgit2.  However, this is still some ways off.  Once this has been completed, the filenames will be renamed to match their official counterparts.
