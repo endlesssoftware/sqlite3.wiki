@@ -11,7 +11,7 @@ For example, take the module sqliteInt.h (renamed to [sqliteint.h](https://githu
 
 However, when looking at that same file from OpenVMS, which has mounted the directory containing sqliteInt.h via NFS, we get the following:
    
-    bender_VTA131> dir sqliteint.h
+    bender_VTA131> dir sqliteInt.h
     %W, no files found
 
 The reason is, because the version of NFS in use at Endless Software Solutions has some [annoying filename translation rules](http://h71000.www7.hp.com/doc/73final/6526/6526pro_048.html#trans_appendix) that come in to play when the filename contains capital letters.
