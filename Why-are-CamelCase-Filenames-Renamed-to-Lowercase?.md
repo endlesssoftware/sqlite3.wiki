@@ -1,4 +1,4 @@
-Occasionally the practise of renaming the camel-case filenames to lowercase is questioned when someone notices either a note in the commit log, like [hb-- commented on 5d5e9ec](https://github.com/endlesssoftware/sqlite3/commit/5d5e9ece60f3a9abdfa02c512236e512a54ed59d#commitcomment-4151647) or after reading [[Merging a New Release]] which include a command to explicitly do so.
+Occasionally the practise of renaming the camel-case filenames to lowercase is questioned when someone notices either a note in the commit log, like [hb-- commented on 5d5e9ec](https://github.com/endlesssoftware/sqlite3/commit/5d5e9ece60f3a9abdfa02c512236e512a54ed59d#commitcomment-4151647) or after reading [[Merging a New Release]] which includes a command to explicitly do so.
 
     rename 'y/A-Z/a-z/' *
 
