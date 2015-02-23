@@ -7,5 +7,6 @@ The purpose of this wiki is not to contain the latest quick work around (that is
   * [[Merging a New Release]]
   * [[SQLite for OpenVMS Version Numbers]]
   * [[Support]]
+  * [[Mailing Lists]]
   * [[Why are CamelCase Filenames Renamed to Lowercase?]]
 
