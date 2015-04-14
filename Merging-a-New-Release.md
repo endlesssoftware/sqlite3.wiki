@@ -54,7 +54,7 @@ Once merged, remove the old branch and push the changes back to Github.
     git branch -D sqlite-3.7.16.0
     git push origin
 
-With the new release now available at Github, go to the (project page)[https://github.com/endlesssoftware/sqlite3] and click the 'release' link.  This will take you to the Releases page.  From there, click "Draft a new release" and fill out the fields, like so:
+With the new release now available at Github, go to the [project page](https://github.com/endlesssoftware/sqlite3) and click the 'release' link.  This will take you to the Releases page.  From there, click "Draft a new release" and fill out the fields, like so:
 
     Tag version: V7.16
     Release title: SQLite3 for OpenVMS V7.16
@@ -63,4 +63,4 @@ With the new release now available at Github, go to the (project page)[https://g
 Obviously, changing for the version being built.  For full details on SQLite version numbering, read [[SQLite for OpenVMS Version Numbers]].
 
 Lastly, it is important not to skip too far ahead between releases as it may become very difficult to consolidate changes and determine what it correct.  It is far better merge the releases incrementally, which will also allow the OpenVMS version to remain in sync with the latest official SQLite.  Join the 
-(sqlite-announce)[http://sqlite.org/support.html] mailing list.
+[sqlite-announce](http://sqlite.org/support.html) mailing list.
